@@ -12,7 +12,7 @@ Buttercup keeps your passwords in an encrypted vault that only you can open. The
 | [buttercup-browser-extension](https://github.com/buttercup-fork/buttercup-browser-extension) | The extension for Chrome and Firefox; works together with the desktop app |
 | [buttercup-core](https://github.com/buttercup-fork/buttercup-core) | The library that reads, writes and encrypts vaults |
 
-The other repositories are the libraries behind them: cloud storage and sign-in clients, import and export, the password generator and the extension's login-form finder. `secure-file-host` is kept for reference; the desktop app no longer uses it.
+The other repositories are the libraries behind them: cloud storage and sign-in clients, import and export, the password generator and the extension's login-form finder. `secure-file-host` is archived: nothing uses it any more.
 
 **Questions and ideas:** [Discussions](https://github.com/orgs/buttercup-fork/discussions). **Bugs:** an issue in the app's repository.
 
